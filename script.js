@@ -11,10 +11,11 @@ function addTask(){
 
     const li = document.createElement("li");
     li.innerHTML =`$ {task} 
-    <span onclick="removeTask(this)">✖️</span>`;
+    <span onclick="removeTask(this)">✖️</span>
+    `;
 
     taskList.appendChild("li");
-    taskInput.value="";
+    taskInput.value = "";
 }
   function removeTask(element){
     element.parentElement.remove();
